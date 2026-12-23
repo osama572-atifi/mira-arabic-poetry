@@ -1,0 +1,26 @@
+مِرآة — خطوات الإطلاق لحساب GitHub
+==================================
+
+حساب GitHub: osama572-atifi
+اسم المستودع: mira-arabic-poetry
+الرابط النهائي المتوقع: https://osama572-atifi.github.io/mira-arabic-poetry/
+
+الحالة: ملفات الموقع مجهزة ومضبوطة للرابط أعلاه. لم يُنشأ مستودع GitHub بعد.
+
+1) افتح https://github.com/new وأنشئ مستودعًا عامًا فارغًا باسم mira-arabic-poetry ضمن حساب osama572-atifi. لا تضف README أو License أو .gitignore؛ اتركه فارغًا.
+2) أخبرني عند إنشائه أو أرسل رابط المستودع. يمكنني بعدها رفع الملفات المتاحة عبر اتصال GitHub المرتبط.
+3) إذا أردت الرفع بنفسك، فك ضغط الحزمة ثم ارفع جميع محتويات مجلد mira_public_v10 إلى جذر المستودع.
+4) في المستودع افتح Settings > Pages، واختر Build and deployment: GitHub Actions.
+5) انتقل إلى Actions وتحقق من نجاح مهمة Deploy Mira to GitHub Pages.
+6) عند النجاح سيكون الموقع على: https://osama572-atifi.github.io/mira-arabic-poetry/
+
+إضافة الموقع إلى Google Search Console
+-------------------------------------
+1) افتح https://search.google.com/search-console/ وسجل الدخول إلى حساب Google الذي تريد إدارة الموقع منه.
+2) اختر Add property ثم URL prefix، وأدخل حرفيًا: https://osama572-atifi.github.io/mira-arabic-poetry/
+3) اختر طريقة HTML tag. أرسل لي قيمة content الموجودة في الوسم الذي تمنحك Google إياه (لا ترسل كلمة المرور أو رموز الدخول).
+4) أضيف رمز التحقق إلى الصفحة الرئيسية وأنشر التعديل. بعد ذلك اضغط Verify في Search Console.
+5) من قسم Sitemaps أرسل: sitemap.xml
+6) استخدم URL Inspection لطلب فهرسة الصفحة الرئيسية والصفحات الأساسية.
+
+مهم: إضافة Sitemap وطلب الفهرسة لا يضمنان ظهور كل الصفحات أو ترتيبًا معينًا. Google تقرر الزحف والفهرسة وفق أنظمتها.

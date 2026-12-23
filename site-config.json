@@ -1,0 +1,11 @@
+{
+  "site_name": "مِرآة – مختبر الذات والشعر العربي القديم",
+  "recommended_repository": "mira-arabic-poetry",
+  "base_url_placeholder": "https://osama572-atifi.github.io/mira-arabic-poetry/",
+  "poet_dossiers": 24,
+  "poems": 54,
+  "muallaqat": 7,
+  "local_poet_roster": 133,
+  "sitemap_urls": 91,
+  "deployment": "GitHub Pages via GitHub Actions"
+}
