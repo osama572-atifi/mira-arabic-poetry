@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://osama572-atifi.github.io/mira-arabic-poetry/sitemap.txt
 Sitemap: https://osama572-atifi.github.io/mira-arabic-poetry/sitemap.xml
